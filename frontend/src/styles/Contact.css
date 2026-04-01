@@ -1,0 +1,132 @@
+.contact-section {
+  position: relative;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #12001f, #050009);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Content layer above 3D */
+.contact-container {
+  width: 80%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  z-index: 2;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.9s ease-out;
+}
+
+/* Animated entrance */
+.contact-container.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* LEFT SIDE */
+.contact-title {
+  font-size: 3.8rem;
+  background: linear-gradient(120deg, #caa9ff, #7b3fe4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.contact-subtext {
+  font-size: 1.55rem;   /* 🔼 clearly bigger now */
+  line-height: 1.8;
+  opacity: 0.95;
+  margin-top: 18px;
+  color: #e3dbff; /* slightly brighter so it stands out */
+  max-width: 600px;
+}
+.contact-label {
+  font-size: 0.95rem;   /* 🔼 bigger */
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #b69bff; /* brighter purple */
+  margin-top: 20px;
+}
+
+.contact-value {
+  font-size: 1.2rem;   /* 🔼 clearly bigger */
+  color: #ffffff;
+  font-weight: 600;    /* stronger importance */
+}
+
+
+.contact-details p {
+  margin: 0; /* reset default spacing */
+}
+
+
+
+/* Studio tagline */
+.studio-tagline {
+  margin-top: 30px;
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+  opacity: 0.8;
+}
+
+/* RIGHT SIDE — GLASS CARD */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 22px;
+  padding: 30px;
+  box-shadow: 0 0 40px rgba(128, 0, 255, 0.2);
+}
+
+.contact-tagline {
+  margin-top: 12px;
+  font-size: 1.05rem; /* slightly bigger */
+  color: #d6c7ff;
+}
+.contact-value:hover {
+  color: #caa9ff;
+}
+
+/* FORM */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+/* Button */
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(120deg, #8b5cff, #6b2cff);
+  border: none;
+  color: white;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+
+.submit-btn:hover {
+  box-shadow: 0px 0px 15px rgba(128, 0, 255, 0.6);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+}
+

@@ -1,0 +1,188 @@
+/* ======== FOOTER BASE (OPEN, NOT BOXED) ======== */
+.footer {
+  width: 100%;
+  background: transparent;
+  color: white;
+  padding: 60px 8%;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Content container */
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 10;
+}
+/* Clean minimal logo container */
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Minimal tech-style mark (your new logo) */
+.footer-mark {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #c084fc, #60a5fa);
+}
+
+/* Thin glowing line like your inspo */
+.footer-divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #c084fc,
+    #60a5fa,
+    transparent
+  );
+  opacity: 0.7;
+  margin-bottom: 40px;
+}
+
+/* ======== GRID LAYOUT (CLEAN, EVEN, NO MESS) ======== */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  gap: 60px;
+  text-align: left;
+}
+
+/* Columns */
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Headings — PERFECT SIZE (not too big, not too small) */
+.footer-col h3 {
+  font-size: 16px;
+  letter-spacing: 1px;
+  color: #c084fc;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+/* Links — clean and readable */
+.footer-col a {
+  color: #d0d0d0;
+  text-decoration: none;
+  font-size: 14.5px;
+  line-height: 1.7;
+  transition: 0.2s ease;
+}
+
+.footer-col a:hover {
+  color: white;
+}
+
+/* Brand */
+.footer-logo {
+  font-size: 26px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #c084fc, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.footer-tagline {
+  color: #e0e0e0;
+  font-size: 14.5px;
+  max-width: 320px;
+  line-height: 1.7;
+}
+
+.footer-microtext {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+/* Contacts — same size as links */
+.contact-item {
+  font-size: 14.5px;
+  color: #e0e0e0;
+}
+
+/* Careers */
+.career-title {
+  margin-top: 12px;
+}
+
+.career-email {
+  font-size: 14.5px;
+  color: #c084fc;
+}
+
+/* ======== BOTTOM ROW (MATCHES INSPO) ======== */
+.footer-bottom-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 50px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 20px;
+}
+
+/* Copyright */
+.footer-copyright {
+  font-size: 13.5px;
+  opacity: 0.7;
+}
+
+/* Social icons */
+.footer-socials {
+  display: flex;
+  gap: 24px;
+}
+
+.social-icon {
+  font-size: 22px;
+  color: white;
+  transition: 0.2s ease;
+  opacity: 0.9;
+}
+
+/* Hover colors */
+.footer-socials a:nth-child(1) .social-icon:hover {
+  color: #0077b5;
+}
+.footer-socials a:nth-child(2) .social-icon:hover {
+  color: #e4405f;
+}
+.footer-socials a:nth-child(3) .social-icon:hover {
+  color: #1da1f2;
+}
+.footer-socials a:nth-child(4) .social-icon:hover {
+  color: #ffffff;
+}
+
+/* ======== RESPONSIVE (STILL CLEAN) ======== */
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .footer-bottom-row {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-tagline {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,123 @@
+.booking-section {
+  min-height: 100vh;
+  background: #0b0c14;
+  color: white;
+  padding: 120px 10%;
+}
+
+.booking-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.booking-header h1 {
+  font-size: 4rem;
+  background: linear-gradient(120deg, #caa9ff, #7b3fe4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.booking-header p {
+  font-size: 1.2rem;
+  opacity: 0.8;
+  margin-top: 10px;
+}
+
+/* Calendly container */
+.calendly-wrapper {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 40px rgba(128, 0, 255, 0.2);
+}
+.booking-section {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #12001f, #050009);
+  color: white;
+  padding: 120px 10%;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Content layer above 3D */
+.booking-content {
+  position: relative;
+  z-index: 2;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.9s ease-out;
+}
+
+/* Animated entrance */
+.booking-content.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Header */
+.booking-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.booking-header h1 {
+  font-size: 4rem;
+  background: linear-gradient(120deg, #caa9ff, #7b3fe4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.booking-header p {
+  font-size: 1.2rem;
+  opacity: 0.85;
+  margin-top: 10px;
+}
+
+/* Calendly Glass Container */
+.calendly-wrapper {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 0 40px rgba(128, 0, 255, 0.25);
+}
+
+/* DARK MODE SYNC */
+@media (prefers-color-scheme: dark) {
+  .booking-section {
+    background: radial-gradient(circle at top, #0b0615, #05040a);
+  }
+
+  .calendly-wrapper {
+    background: rgba(255, 255, 255, 0.04);
+  }
+}
+.calendly-wrapper {
+  position: relative;
+  background: #0b0615;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 0 40px rgba(128, 0, 255, 0.25);
+}
+
+/* Dark overlay on iframe */
+.calendly-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    rgba(11, 6, 21, 0.2),
+    rgba(11, 6, 21, 0.4)
+  );
+  pointer-events: none; /* IMPORTANT — keeps iframe clickable */
+}.open-calendly-btn {
+  background: linear-gradient(120deg, #8b5cff, #6b2cff);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+

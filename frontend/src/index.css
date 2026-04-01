@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  background: #07070f;
+  color: white;
+  font-family: "Satoshi', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif";
+}
+
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}

@@ -1,0 +1,130 @@
+.flow-section {
+  padding: 160px 10%;
+  background: linear-gradient(to bottom, #050812, #0b0f1a);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Big animated glowing aura in background */
+.flow-section::before {
+  content: "";
+  position: absolute;
+  top: -40%;
+  left: 25%;
+  width: 800px;
+  height: 800px;
+  background: radial-gradient(circle, rgba(166,108,255,0.25), transparent 70%);
+  filter: blur(120px);
+  animation: glowMove 10s infinite alternate ease-in-out;
+}
+
+/* Second glow for depth */
+.flow-section::after {
+  content: "";
+  position: absolute;
+  bottom: -40%;
+  right: 20%;
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, rgba(124,58,237,0.2), transparent 70%);
+  filter: blur(100px);
+  animation: glowMove 8s infinite alternate-reverse ease-in-out;
+}
+
+@keyframes glowMove {
+  0% {
+    transform: translateX(-60px);
+  }
+  100% {
+    transform: translateX(60px);
+  }
+}
+
+.flow-container {
+  position: relative;
+  z-index: 2;
+}
+
+/* BIGGER TITLE */
+.flow-title {
+  font-size: 4rem;
+  text-align: center;
+  margin-bottom: 20px;
+  background: linear-gradient(45deg, #ffffff, #a66cff);
+  -webkit-background-clip: text;
+  color: transparent;
+  letter-spacing: 1px;
+}
+
+/* NEW SUBTITLE (adds premium feel) */
+.flow-subtitle {
+  text-align: center;
+  font-size: 1.3rem;
+  max-width: 800px;
+  margin: 0 auto 80px auto;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Bigger grid */
+.flow-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+}
+
+/* Bigger, more stylish cards */
+.flow-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 40px;
+  border-radius: 22px;
+  backdrop-filter: blur(12px);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Animated gradient border on hover */
+.flow-card::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  background: linear-gradient(45deg, #7c3aed, #a66cff, #ffffff);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: -1;
+}
+
+.flow-card:hover::before {
+  opacity: 1;
+}
+
+.flow-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 60px rgba(166, 108, 255, 0.35);
+}
+
+/* Bigger numbers */
+.flow-number {
+  font-size: 3rem;
+  font-weight: 900;
+  background: linear-gradient(45deg, #ffffff, #a66cff);
+  -webkit-background-clip: text;
+  color: transparent;
+  margin-bottom: 12px;
+  display: block;
+}
+
+/* Bigger headings */
+.flow-card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+/* Bigger body text */
+.flow-card p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+}

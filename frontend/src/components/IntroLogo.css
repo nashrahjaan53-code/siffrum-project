@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&display=swap");
+
+/* CONTAINER */
+.intro-container {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at center, #0b0b2a, #000);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  perspective: 1000px;
+  z-index: 9999;
+}
+
+/* PARTICLES WRAPPER */
+.particles {
+  position: absolute;
+  inset: 0;
+}
+
+/* SINGLE PARTICLE */
+.particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: rgba(160, 180, 255, 0.9);
+  border-radius: 50%;
+  will-change: transform, opacity;
+}
+
+/* ORBIT */
+.orbit {
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  border: 1px solid rgba(140, 160, 255, 0.3);
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* ORBIT RING LAYERS */
+.orbit::before,
+.orbit::after {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  border: 1px solid rgba(140, 160, 255, 0.25);
+}
+
+/* LOGO */
+.intro-logo {
+  position: relative;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(3.5rem, 8vw, 7.5rem);
+  letter-spacing: 0.35em;
+  background: linear-gradient(120deg, #8a3bff, #35ccff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 60px rgba(138, 59, 255, 0.45);
+  transform: translateZ(0);
+}
+
+/* PLANET */
+.planet {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 30% 30%,
+    #5b8bff,
+    #2a3a8f,
+    #121a45
+  );
+  box-shadow:
+    inset -30px -30px 60px rgba(0, 0, 0, 0.5),
+    0 0 120px rgba(80, 120, 255, 0.35);
+  opacity: 0.55;
+}
